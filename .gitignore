@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+
+# Cassette audio stays local — several tracks exceed GitHub's 100MB limit
+# and this disk is too full to pack them into git objects.
+public/audio/*
+!public/audio/README.md
