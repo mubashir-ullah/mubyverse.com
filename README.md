@@ -4,7 +4,7 @@ My portfolio, and the project behind it.
 
 **Live:** [mubyverse.com](https://mubyverse.com)
 
-A quiet hillside desk you scroll into. The computer, resume, cassette, and Rubik’s cube open from the scene. I am a freelance remote software developer based in Booni, Chitral.
+A quiet hillside desk you scroll into. The computer, resume, cassette, and Rubik’s cube open from the scene. I am a freelance remote software developer based in Chitral, Pakistan.
 
 ## Stack
 

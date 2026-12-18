@@ -72,11 +72,6 @@ export function FlatFallback() {
       <section className="flat-section" aria-labelledby="flat-contact">
         <h2 id="flat-contact">Contact</h2>
         <p>
-          <a className="flat-link" href={`mailto:${SITE.contact.email}`}>
-            {SITE.contact.email}
-          </a>
-        </p>
-        <p>
           <a className="flat-link" href={SITE.contact.github} target="_blank" rel="noreferrer">
             GitHub
           </a>
@@ -84,14 +79,19 @@ export function FlatFallback() {
           <a className="flat-link" href={SITE.contact.linkedin} target="_blank" rel="noreferrer">
             LinkedIn
           </a>
+          {' · '}
+          <a className="flat-link" href={`mailto:${SITE.contact.email}`}>
+            {SITE.contact.email}
+          </a>
+          {' · '}
+          <a className="flat-link" href={SITE.contact.x} target="_blank" rel="noreferrer">
+            X
+          </a>
+          {' · '}
+          <a className="flat-link" href={SITE.contact.website} target="_blank" rel="noreferrer">
+            {SITE.domain}
+          </a>
         </p>
-        {SITE.contact.socials.map((social) => (
-          <p key={social.name}>
-            <a className="flat-link" href={social.url} target="_blank" rel="noreferrer">
-              {social.name}
-            </a>
-          </p>
-        ))}
       </section>
     </div>
   )

@@ -18,18 +18,18 @@ export const SITE = {
   /** Soft greeting shown over the cloud loader. */
   loaderGreeting: 'Hello',
   loaderGreetingSub: 'From the hills',
-  tagline: 'Developer & Entrepreneur from Booni, Chitral',
+  tagline: 'Developer & Entrepreneur from Chitral, Pakistan',
   /** In-app / brand description (desk experience). */
   description:
     'Portfolio of Mubashir, The Still Developer. A quiet hillside desk with a retro computer, cassette player, Rubik\'s cube, and resume.',
   /** Search / social meta for hire intent. */
   seoTitle: 'Mubashir | Portfolio Website',
   seoDescription:
-    'Hire Mubashir, a freelance remote software developer for React, Next.js, Node.js, Python, and product builds. Based in Booni, Chitral. Email 1.mubashirullah@gmail.com to start.',
+    'Hire Mubashir, a freelance remote software developer for React, Next.js, Node.js, Python, and product builds. Based in Chitral, Pakistan. Email 1.mubashirullah@gmail.com to start.',
   /** Visible H1 for crawlable hire copy. */
   seoHeading: 'Hire a freelance remote software developer',
   intro:
-    'Software developer and entrepreneur based in Booni, Chitral. I design and build reliable digital products for startups and teams who need a remote freelance developer.',
+    'Software developer and entrepreneur based in Chitral, Pakistan. I design and build reliable digital products for startups and teams who need a remote freelance developer.',
   hirePitch:
     'I take on freelance and remote software projects end to end: web apps, AI-assisted tools, learning platforms, and custom product work. You get clear communication, solid engineering, and a partner who ships.',
   /** Production site origin used for Open Graph / absolute asset URLs. */
@@ -41,13 +41,8 @@ export const SITE = {
     email: '1.mubashirullah@gmail.com',
     github: 'https://github.com/mubashir-ullah',
     linkedin: 'https://www.linkedin.com/in/mubashir-ullah/',
+    x: 'https://x.com/mubyverse',
     website: 'https://mubyverse.com',
-    socials: [
-      { name: 'Instagram', url: 'https://www.instagram.com/mubyverse/' },
-      { name: 'TikTok', url: 'https://www.tiktok.com/@mubyverse' },
-      { name: 'Facebook', url: 'https://www.facebook.com/mubyverse' },
-      { name: 'X', url: 'https://x.com/mubyverse' },
-    ],
   },
   skills: [
     'TypeScript',

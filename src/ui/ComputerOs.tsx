@@ -184,19 +184,11 @@ function AboutView() {
 }
 
 function ContactView() {
-  const { email, github, linkedin, website, socials } = SITE.contact
+  const { email, github, linkedin, x, website } = SITE.contact
   return (
     <div className="crt-body">
       <p className="crt-lead">Contact</p>
       <ul className="crt-links">
-        <li>
-          <a href={`mailto:${email}`}>{email}</a>
-        </li>
-        <li>
-          <a href={website} target="_blank" rel="noreferrer">
-            {SITE.domain}
-          </a>
-        </li>
         <li>
           <a href={github} target="_blank" rel="noreferrer">
             GitHub
@@ -207,13 +199,19 @@ function ContactView() {
             LinkedIn
           </a>
         </li>
-        {socials.map((social) => (
-          <li key={social.name}>
-            <a href={social.url} target="_blank" rel="noreferrer">
-              {social.name}
-            </a>
-          </li>
-        ))}
+        <li>
+          <a href={`mailto:${email}`}>{email}</a>
+        </li>
+        <li>
+          <a href={x} target="_blank" rel="noreferrer">
+            X
+          </a>
+        </li>
+        <li>
+          <a href={website} target="_blank" rel="noreferrer">
+            {SITE.domain}
+          </a>
+        </li>
       </ul>
     </div>
   )

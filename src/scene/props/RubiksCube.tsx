@@ -6,6 +6,8 @@ const PLASTIC = '#1a1a1a'
 const CUBIE = 0.028
 const GAP = 0.002
 const STEP = CUBIE + GAP
+/** Group origin is the bottom face; the visual centre sits this far above it. */
+export const CUBE_CENTER_LIFT = (STEP * 2 + CUBIE) / 2
 
 const FACE_NORMALS: [number, number, number][] = [
   [0, 1, 0],

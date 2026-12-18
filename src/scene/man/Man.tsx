@@ -1,11 +1,12 @@
-import { Component, Suspense, useEffect, useState, type ReactNode } from 'react'
+import { Component, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import type { Group } from 'three'
 import { SITE } from '../../config/site'
 import { Hotspot } from '../props/Hotspot'
-import { RubiksCube } from '../props/RubiksCube'
+import { RubiksCube, CUBE_CENTER_LIFT } from '../props/RubiksCube'
 import { AvatarModel } from './AvatarModel'
-import { CUBE_HOLD, PlaceholderMan } from './PlaceholderMan'
+import { PlaceholderMan } from './PlaceholderMan'
 
-const URL_ME = `${import.meta.env.BASE_URL}models/me.glb`
+const URL_ME = `${import.meta.env.BASE_URL}models/model-5.glb`
 
 class ModelBoundary extends Component<{ fallback: ReactNode; children: ReactNode }, { failed: boolean }> {
   state = { failed: false }
@@ -13,7 +14,7 @@ class ModelBoundary extends Component<{ fallback: ReactNode; children: ReactNode
     return { failed: true }
   }
   componentDidCatch(error: unknown) {
-    console.warn('me.glb could not be loaded; showing the placeholder.', error)
+    console.warn('Avatar model could not be loaded; showing the placeholder.', error)
   }
   render() {
     return this.state.failed ? this.props.fallback : this.props.children
@@ -32,6 +33,7 @@ async function modelExists() {
 
 export function Man({ reducedMotion }: { reducedMotion: boolean }) {
   const [hasModel, setHasModel] = useState<boolean | null>(null)
+  const hold = useRef<Group>(null)
 
   useEffect(() => {
     let live = true
@@ -50,7 +52,7 @@ export function Man({ reducedMotion }: { reducedMotion: boolean }) {
     ) : hasModel ? (
       <ModelBoundary fallback={placeholder}>
         <Suspense fallback={null}>
-          <AvatarModel url={URL_ME} reducedMotion={reducedMotion} />
+          <AvatarModel url={URL_ME} reducedMotion={reducedMotion} hold={hold} />
         </Suspense>
       </ModelBoundary>
     ) : null
@@ -69,9 +71,12 @@ export function Man({ reducedMotion }: { reducedMotion: boolean }) {
         {body}
       </Hotspot>
 
-      {/* If a custom avatar is used, float the cube at the hold pose until a hand bone is wired. */}
       {hasModel === true && (
-        <RubiksCube position={CUBE_HOLD.position} rotation={CUBE_HOLD.rotation} />
+        <group ref={hold}>
+          <group rotation={[0.22, -0.3, 0.04]}>
+            <RubiksCube position={[0, -CUBE_CENTER_LIFT, 0]} />
+          </group>
+        </group>
       )}
     </>
   )

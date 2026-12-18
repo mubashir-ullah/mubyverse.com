@@ -406,6 +406,7 @@ main.is-flat .sound-mute:hover { background: rgb(43 42 31 / 0.1); }
   .portrait-bubble-wrap {
     align-items: flex-end;
     justify-content: center;
+    padding: 0.75rem 0.85rem 5.4rem;
   }
   .portrait-bubble {
     width: min(360px, 100%);

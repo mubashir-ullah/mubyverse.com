@@ -18,7 +18,7 @@ export function SeoCrawl({ mode = 'visible' }: Props) {
     <section className={className} aria-label="Hire Mubashir">
       <h1>{SITE.seoHeading}</h1>
       <p>
-        {SITE.fullName} is a {SITE.jobTitle.toLowerCase()} from Booni, Chitral. {SITE.intro}
+        {SITE.fullName} is a {SITE.jobTitle.toLowerCase()} from Chitral, Pakistan. {SITE.intro}
       </p>
 
       <h2>What you can hire me for</h2>

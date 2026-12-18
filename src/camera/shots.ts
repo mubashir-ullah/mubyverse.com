@@ -204,17 +204,17 @@ export function cubeShot(aspect: number): Pose {
   }
 }
 
-/** Live portrait — face clear, slightly zoomed out so shoulders breathe. */
+/** Live portrait. On a tall phone the about card fills the bottom, so the face sits above it. */
 export function portraitShot(aspect: number): Pose {
   const p = portraitFactor(aspect)
   return {
-    px: HEAD.x - 0.12,
-    py: HEAD.y + 0.04,
-    pz: -1.45 - p * 0.45,
+    px: HEAD.x - 0.06,
+    py: HEAD.y - p * 0.05,
+    pz: -1.5 - p * 0.7,
     tx: HEAD.x,
-    ty: HEAD.y + 0.01,
+    ty: HEAD.y - p * 0.42,
     tz: HEAD.z,
-    fov: 26 + p * 7,
+    fov: 27 + p * 5,
   }
 }
 
